@@ -1,0 +1,17 @@
+.character_card {
+    border: 1px solid cyan;
+    border-radius: 4px;
+    width: 220px;
+    margin: 15px;
+    text-align: center;
+}
+.image_container {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+
+}
+img {
+  width: 120px;
+  height: 120px;
+}
